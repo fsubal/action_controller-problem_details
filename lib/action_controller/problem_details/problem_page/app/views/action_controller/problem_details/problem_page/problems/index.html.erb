@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Problem Types</title>
+  <style>
+    body { font-family: ui-sans-serif, system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #1f2328; }
+    h1 { border-bottom: 1px solid #d1d9e0; padding-bottom: .5rem; }
+    li { margin: .25rem 0; }
+    code { background: #f6f8fa; padding: .1em .3em; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Problem Types</h1>
+  <% if @slugs.empty? %>
+    <p>No problem documents found. Add Markdown files (e.g. <code>validation_failed.md</code>) to <code>app/problems/</code>.</p>
+  <% else %>
+    <ul>
+      <% @slugs.each do |slug| %>
+        <li><%= link_to slug, problem_path(slug) %></li>
+      <% end %>
+    </ul>
+  <% end %>
+</body>
+</html>

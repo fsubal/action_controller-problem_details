@@ -1,0 +1,8 @@
+ja:
+  problem_details:
+    not_found:
+      title: "見つかりませんでした"
+    validation_failed:
+      title: "バリデーションに失敗しました"
+    parameter_missing:
+      title: "パラメータが不足しています"

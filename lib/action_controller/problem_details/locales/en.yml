@@ -1,0 +1,8 @@
+en:
+  problem_details:
+    not_found:
+      title: "Not Found"
+    validation_failed:
+      title: "Validation Failed"
+    parameter_missing:
+      title: "Parameter Missing"
